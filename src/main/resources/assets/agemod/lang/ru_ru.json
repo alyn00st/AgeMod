@@ -1,12 +1,15 @@
 {
   "itemGroup.agemod": "AgeMod",
+  "item.agemod.portable_crafting_table": "Переносной верстак",
   "item.agemod.flint_pickaxe": "Кремнёвая кирка",
   "item.agemod.flint_sword": "Кремнёвый меч",
   "item.agemod.flint_shovel": "Кремнёвая лопата",
   "item.agemod.flint_axe": "Кремнёвый топор",
+  "container.agemod.portable_crafting_table": "Переносной верстак",
   "agemod.configuration.title": "Настройки AgeMod",
   "agemod.configuration.section.agemod.common.toml": "Общие настройки AgeMod",
   "agemod.configuration.section.agemod.common.toml.title": "Общие настройки AgeMod",
   "agemod.configuration.requireAxeForLogs": "Требовать топор для добычи брёвен",
-  "agemod.configuration.dirtFlintDropChance": "Шанс выпадения кремня из земли"
+  "agemod.configuration.dirtFlintDropChance": "Шанс выпадения кремня из земли",
+  "agemod.configuration.leavesStickDropChance": "Шанс выпадения палок из листьев"
 }

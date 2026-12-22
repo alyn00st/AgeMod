@@ -13,6 +13,11 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public final class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(AgeMod.MODID);
 
+    public static final DeferredItem<PortableCraftingTableItem> PORTABLE_CRAFTING_TABLE = ITEMS.register(
+            "portable_crafting_table",
+            () -> new PortableCraftingTableItem(new Item.Properties().stacksTo(1))
+    );
+
     public static final DeferredItem<SwordItem> FLINT_SWORD = ITEMS.register(
             "flint_sword",
             () -> new SwordItem(

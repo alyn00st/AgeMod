@@ -1,6 +1,7 @@
 {
   "replace": false,
   "entries": [
-    "agemod:flint_from_dirt"
+    "agemod:flint_from_dirt",
+    "agemod:stick_from_leaves"
   ]
 }

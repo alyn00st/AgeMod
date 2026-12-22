@@ -1,12 +1,15 @@
 {
   "itemGroup.agemod": "AgeMod",
+  "item.agemod.portable_crafting_table": "Portable Crafting Table",
   "item.agemod.flint_pickaxe": "Flint Pickaxe",
   "item.agemod.flint_sword": "Flint Sword",
   "item.agemod.flint_shovel": "Flint Shovel",
   "item.agemod.flint_axe": "Flint Axe",
+  "container.agemod.portable_crafting_table": "Portable Crafting Table",
   "agemod.configuration.title": "AgeMod Config",
   "agemod.configuration.section.agemod.common.toml": "AgeMod Common Config",
   "agemod.configuration.section.agemod.common.toml.title": "AgeMod Common Config",
   "agemod.configuration.requireAxeForLogs": "Require Axe for Logs",
-  "agemod.configuration.dirtFlintDropChance": "Dirt Flint Drop Chance"
+  "agemod.configuration.dirtFlintDropChance": "Dirt Flint Drop Chance",
+  "agemod.configuration.leavesStickDropChance": "Leaves Stick Drop Chance"
 }

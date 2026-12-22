@@ -15,6 +15,9 @@ public final class ModLootModifiers {
     public static final DeferredHolder<MapCodec<? extends IGlobalLootModifier>, MapCodec<FlintFromDirtLootModifier>> FLINT_FROM_DIRT =
             LOOT_MODIFIER_SERIALIZERS.register("flint_from_dirt", () -> FlintFromDirtLootModifier.CODEC);
 
+    public static final DeferredHolder<MapCodec<? extends IGlobalLootModifier>, MapCodec<StickFromLeavesLootModifier>> STICK_FROM_LEAVES =
+            LOOT_MODIFIER_SERIALIZERS.register("stick_from_leaves", () -> StickFromLeavesLootModifier.CODEC);
+
     private ModLootModifiers() {
     }
 

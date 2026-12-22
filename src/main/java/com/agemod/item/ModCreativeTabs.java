@@ -20,6 +20,7 @@ public final class ModCreativeTabs {
                     .withTabsBefore(CreativeModeTabs.COMBAT)
                     .icon(() -> ModItems.FLINT_AXE.get().getDefaultInstance())
                     .displayItems((parameters, output) -> {
+                        output.accept(ModItems.PORTABLE_CRAFTING_TABLE.get());
                         output.accept(ModItems.FLINT_AXE.get());
                         output.accept(ModItems.FLINT_PICKAXE.get());
                         output.accept(ModItems.FLINT_SHOVEL.get());
@@ -37,6 +38,7 @@ public final class ModCreativeTabs {
 
     private static void addToVanillaTabs(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
+            event.accept(ModItems.PORTABLE_CRAFTING_TABLE);
             event.accept(ModItems.FLINT_SHOVEL);
             event.accept(ModItems.FLINT_PICKAXE);
             event.accept(ModItems.FLINT_AXE);

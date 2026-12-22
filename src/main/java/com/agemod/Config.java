@@ -13,6 +13,10 @@ public final class Config {
             .comment("Chance (0.0 to 1.0) to drop flint when mining dirt blocks (#agemod:flint_dirt) without Silk Touch.")
             .defineInRange("dirtFlintDropChance", 0.35, 0.0, 1.0);
 
+    public static final ModConfigSpec.DoubleValue LEAVES_STICK_DROP_CHANCE = BUILDER
+            .comment("Chance (0.0 to 1.0) to drop a stick when breaking leaves (#minecraft:leaves) without Silk Touch or Shears.")
+            .defineInRange("leavesStickDropChance", 0.40, 0.0, 1.0);
+
     static final ModConfigSpec SPEC = BUILDER.build();
 
     private Config() {
