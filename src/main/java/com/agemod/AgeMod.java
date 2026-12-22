@@ -1,6 +1,9 @@
 package com.agemod;
 
 import com.agemod.event.WoodHarvestEvents;
+import com.agemod.item.ModCreativeTabs;
+import com.agemod.item.ModItems;
+import com.agemod.loot.ModLootModifiers;
 import com.mojang.logging.LogUtils;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
@@ -15,6 +18,10 @@ public class AgeMod {
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public AgeMod(IEventBus modEventBus, ModContainer modContainer) {
+        ModItems.register(modEventBus);
+        ModCreativeTabs.register(modEventBus);
+        ModLootModifiers.register(modEventBus);
+
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
         NeoForge.EVENT_BUS.addListener(WoodHarvestEvents::onHarvestCheck);
     }

@@ -9,6 +9,10 @@ public final class Config {
             .comment("If true, logs (#minecraft:logs) only drop items when mined with an axe.")
             .define("requireAxeForLogs", true);
 
+    public static final ModConfigSpec.DoubleValue DIRT_FLINT_DROP_CHANCE = BUILDER
+            .comment("Chance (0.0 to 1.0) to drop flint when mining dirt blocks (#agemod:flint_dirt) without Silk Touch.")
+            .defineInRange("dirtFlintDropChance", 0.35, 0.0, 1.0);
+
     static final ModConfigSpec SPEC = BUILDER.build();
 
     private Config() {
