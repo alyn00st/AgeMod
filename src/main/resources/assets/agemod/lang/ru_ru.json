@@ -1,0 +1,6 @@
+{
+  "agemod.configuration.title": "Настройки AgeMod",
+  "agemod.configuration.section.agemod.common.toml": "Общие настройки AgeMod",
+  "agemod.configuration.section.agemod.common.toml.title": "Общие настройки AgeMod",
+  "agemod.configuration.requireAxeForLogs": "Требовать топор для добычи брёвен"
+}

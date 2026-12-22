@@ -1,0 +1,6 @@
+{
+  "agemod.configuration.title": "AgeMod Config",
+  "agemod.configuration.section.agemod.common.toml": "AgeMod Common Config",
+  "agemod.configuration.section.agemod.common.toml.title": "AgeMod Common Config",
+  "agemod.configuration.requireAxeForLogs": "Require Axe for Logs"
+}
